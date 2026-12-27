@@ -24,7 +24,7 @@ Measured on 367 real creatures (vanilla, DLCs, Poupun, Dark Ages, Kenshi, Vanill
 |---|---|
 | `guide_beast` | wolves, cats, bears, boars: four legs, low head |
 | `guide_tall` | deer, horses, long necks: head above the chest |
-| `guide_winged` | dragons, bats, birds with folded wings |
+| `guide_winged` | dragons, bats, winged beasts: bat wings swept back toward the tail |
 | `guide_serpent` | lizards, crocodiles, salamanders, long low bodies |
 | `guide_insect` | insects, spiders, crabs, shelled crawlers |
 | `guide_brute` | ogres, ghouls, golems, demons: upright on two feet |
@@ -76,9 +76,16 @@ BACKGROUND: flat pure magenta #FF00FF everywhere, no ground, no shadow under the
 
 | Slot | beast, serpent | winged | insect | tall | brute, mass |
 |---|---|---|---|---|---|
-| `[VIEW]` | ` seen from high above, with the back stacked above the low-set head` | same + ` and folded bat wings at both sides` (birds: `folded feathered wings`) | ` seen from high above, with the abdomen stacked above the low-set head` | ` with the head at the top of a long neck above the chest` | empty |
+| `[VIEW]` | ` seen from high above, with the back stacked above the low-set head` | same as beast, plus the WINGS lines below | ` seen from high above, with the abdomen stacked above the low-set head` | ` with the head at the top of a long neck above the chest` | empty |
 | `[EYES]` | `angry slanted almonds` | same | `shapes` | `angry slanted almonds` | `shapes` |
 | `[FEET]` | `The belly hangs low; feet are only small rounded bumps on the bottom edge of the body. ` | same | empty | same as beast | empty |
+
+**Winged guide:** add these two lines under VIEWS, or the wings flip between views:
+```
+WINGS: one single half-open wing pose, seen from three sides, exactly as in the reference. The wings grow from the shoulders and sweep back toward the tail. Left view: wing tips point UP. Middle view: wing tips point LEFT. Right view: wing tips point DOWN.
+TAIL: left view: the tail is only at the very top, behind the body, and the chin is the lowest point with nothing below it. Middle view: at the left. Right view: at the bottom.
+```
+When you check the sheet, wing tips must point toward the tail in all three views. Bird guide: `[VIEW]` as beast plus ` and folded feathered wings at both sides`.
 
 For the other guides, `[VIEW]` and `[FEET]`:
 - shell: ` seen from high above, with the domed shell behind and above the low-set head`; feet line as beast.
