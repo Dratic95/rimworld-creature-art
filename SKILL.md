@@ -29,7 +29,7 @@ Measured on 367 real creatures (vanilla, DLCs, Poupun, Dark Ages, Kenshi, Vanill
 | `guide_insect` | insects, spiders, crabs, shelled crawlers |
 | `guide_brute` | ogres, ghouls, golems, demons: upright on two feet |
 | `guide_mass` | slimes, flesh heaps, legless blobs, toads |
-| `guide_bird` | birds with feathered wings |
+| `guide_bird` | birds with folded feathered wings, head up |
 | `guide_twotail` | four legs and two tails |
 | `guide_threehead` | four legs and three heads |
 | `guide_sixleg` | six stub legs, broad armoured bodies |
@@ -85,13 +85,21 @@ BACKGROUND: flat pure magenta #FF00FF everywhere, no ground, no shadow under the
 WINGS: one single half-open wing pose, seen from three sides, exactly as in the reference. The wings grow from the shoulders and sweep back toward the tail. Left view: wing tips point UP. Middle view: wing tips point LEFT. Right view: wing tips point DOWN.
 TAIL: left view: the tail is only at the very top, behind the body, and the chin is the lowest point with nothing below it. Middle view: at the left. Right view: at the bottom.
 ```
-When you check the sheet, wing tips must point toward the tail in all three views. Bird guide: `[VIEW]` as beast plus ` and folded feathered wings at both sides`.
+When you check the sheet, wing tips must point toward the tail in all three views.
+
+**Bird guides (bird and longbird):** add these two lines under VIEWS instead:
+```
+WINGS: one single folded wing pose, seen from three sides, exactly as in the reference. The wings lie closed against the body, like a resting duck, and point toward the tail. Left view: only the rounded front edge shows at each side and the wing tips point UP behind the shoulders. Middle view: wing tips point LEFT. Right view: wing tips point DOWN.
+TAIL: left view: hidden behind the body. Middle view: at the left. Right view: at the bottom.
+```
+Add `spread wings, raised arms` to `avoid`.
 
 For the other guides, `[VIEW]` and `[FEET]`:
 - shell: ` seen from high above, with the domed shell behind and above the low-set head`; feet line as beast.
 - coil: ` with the raised head and neck above the stacked coils`; no feet line.
 - crawler: ` seen from high above, with the body rings stacked above the low-set head`; no feet line.
-- longbird: ` with the small head at the top of a long thin neck above the body and folded feathered wings at both sides`; feet line: `Two very short thin legs. `
+- bird: ` with the head at the top, the chest below it and a folded feathered wing at each side`; feet line: `Two very short feet. `
+- longbird: ` with the small head at the top of a long thin neck above the body and a folded feathered wing at each side`; feet line: `Two very short feet. `
 - floater: ` with the head at the top, arms at the sides and the lower body narrowing to a point`; feet line: `It has no legs or feet and hovers. `
 - scorpion: ` seen from high above, with the curled tail rising behind the low-set head and a pincer at each side`; no feet line.
 - pawn: ` with the big round head sitting directly on a plain limbless body`; feet line: `It has no arms, no hands, no legs and no feet: the body is one plain rounded shape that simply ends at the bottom. `. Add `arms, hands, legs, feet, boots, trousers` to `avoid`.
