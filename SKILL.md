@@ -33,6 +33,13 @@ Measured on 367 real creatures (vanilla, DLCs, Poupun, Dark Ages, Kenshi, Vanill
 | `guide_twotail` | four legs and two tails |
 | `guide_threehead` | four legs and three heads |
 | `guide_sixleg` | six stub legs, broad armoured bodies |
+| `guide_shell` | tortoises, turtles, armadillos: a domed shell with the head peeking out |
+| `guide_coil` | cobras, giant snakes: stacked coils, raised neck |
+| `guide_crawler` | centipedes, larvae, worms: stacked body rings |
+| `guide_longbird` | ostriches, flamingos, herons, swans |
+| `guide_floater` | wraiths, spirits, hovering machines: arms, no legs |
+| `guide_scorpion` | scorpions: pincers in front, tail curled over the back |
+| `guide_pawn` | people-like creatures in the style of a colonist: big head on a plain body, no arms or legs (goblins, raiders, cultists) |
 
 Use the `_green` file, and green in the prompt, when the creature is pink, purple or magenta. Never use green for a green creature.
 
@@ -43,7 +50,7 @@ The model copies the guide's shapes. If no guide fits (tentacles, eight arms), a
 ### 2. Describe the creature
 - Open with what it is, then 4 to 6 big features. At least two must change the outline: horns, mane, spines, tusks, ears, plates.
 - Give every part a plain colour: "plain dull grey-green hide, pale sand-coloured horns".
-- Avoid dirt words (rust, cave, weathered, tattered, rotten): they bring grain and grime. Avoid "lean", "wolf-like", "muscular": they bring long legs and muscles.
+- Avoid dirt words (rust, even as a colour: say "brick red"; cave, weathered, tattered, rotten): they bring grain and grime. Avoid "lean", "wolf-like", "muscular": they bring long legs and muscles.
 - Fur, feathers, moss: "a few large pointed tufts".
 - Texture words bring texture: say "smooth plain hide", never "scales" or "bark" (add `scale pattern` or `bark lines` to `avoid`). But do not make everything "smooth" and "rounded": that turns monsters into toys. Give bosses and scary ones "sharp", "angular", "hard-edged", "long and powerful, not fat", "terrifying", and put `fat, chubby, cute, round eyes` in `avoid`. This turned a toad-like dragon into a dragon king in one try.
 - Exact counts ("two tails", "three heads") only work with a guide that has them.
@@ -72,6 +79,16 @@ BACKGROUND: flat pure magenta #FF00FF everywhere, no ground, no shadow under the
 | `[VIEW]` | ` seen from high above, with the back stacked above the low-set head` | same + ` and folded bat wings at both sides` (birds: `folded feathered wings`) | ` seen from high above, with the abdomen stacked above the low-set head` | ` with the head at the top of a long neck above the chest` | empty |
 | `[EYES]` | `angry slanted almonds` | same | `shapes` | `angry slanted almonds` | `shapes` |
 | `[FEET]` | `The belly hangs low; feet are only small rounded bumps on the bottom edge of the body. ` | same | empty | same as beast | empty |
+
+For the other guides, `[VIEW]` and `[FEET]`:
+- shell: ` seen from high above, with the domed shell behind and above the low-set head`; feet line as beast.
+- coil: ` with the raised head and neck above the stacked coils`; no feet line.
+- crawler: ` seen from high above, with the body rings stacked above the low-set head`; no feet line.
+- longbird: ` with the small head at the top of a long thin neck above the body and folded feathered wings at both sides`; feet line: `Two very short thin legs. `
+- floater: ` with the head at the top, arms at the sides and the lower body narrowing to a point`; feet line: `It has no legs or feet and hovers. `
+- scorpion: ` seen from high above, with the curled tail rising behind the low-set head and a pincer at each side`; no feet line.
+- pawn: ` with the big round head sitting directly on a plain limbless body`; feet line: `It has no arms, no hands, no legs and no feet: the body is one plain rounded shape that simply ends at the bottom. `. Add `arms, hands, legs, feet, boots, trousers` to `avoid`.
+Remove `claws and toes` from `avoid` for floater and scorpion.
 
 `avoid` (the negative prompt; without such a field, add it at the end as "Avoid: ..."):
 ```
