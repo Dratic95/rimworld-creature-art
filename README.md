@@ -4,7 +4,7 @@ A skill that teaches Claude to draw creatures in RimWorld's style: front, side a
 
 ![Fourteen creatures made with the skill, each from the front, side and back](examples/showcase.png)
 
-[More examples](examples/more_examples.png). All were made with the cheapest image quality, about 2 to 5 cents per creature.
+These were made with the cheapest image quality, one or two pictures each (about 2 to 5 cents per creature). [More examples](examples/more_examples.png) from while the skill was being built.
 
 ## How it works
 
