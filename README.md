@@ -1,0 +1,31 @@
+# RimWorld creature art
+
+A skill that teaches Claude to draw creatures in RimWorld's style: front, side and back view, ready for a mod.
+
+![Example creatures](examples/showcase.png)
+
+## You need
+- Claude Code (or another AI assistant that can read `SKILL.md` and run commands).
+- An AI image generator that accepts a reference picture. It was tested with Arcane Studio only.
+- [uv](https://docs.astral.sh/uv/), a free program that runs the finishing script. The first run downloads what it needs.
+
+## Install
+With git, inside your skills folder: `git clone https://github.com/Dratic95/rimworld-creature-art`
+
+Or click **Code > Download ZIP**, unzip, rename the folder to `rimworld-creature-art`, and put it in your skills folder.
+
+The skills folder is:
+- Windows: `C:\Users\YOU\.claude\skills\`
+- Mac and Linux: `~/.claude/skills/`
+
+Start a new chat and ask: "Draw a horned swamp wolf for my RimWorld mod."
+
+## Without Claude
+Open `SKILL.md`, copy the prompt, fill in the parts in [brackets], and give it to your image generator together with a picture from `guides/`. Then run:
+
+    uv run scripts/creature_tool.py finish SHEET.png --name MyCreature --out my_folder
+
+## Good to know
+- Expect one or two tries per creature. Always look at the result yourself.
+- The example creatures and guides are AI- and script-made; no game or mod art is included. `scripts/read_game_art.py` unpacks your own copy of RimWorld 1.7 to look at: do not share those pictures or feed them to an image generator.
+- Fan-made, not connected to Ludeon Studios.
