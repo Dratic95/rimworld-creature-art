@@ -2,7 +2,13 @@
 
 A skill that teaches Claude to draw creatures in RimWorld's style: front, side and back view, ready for a mod.
 
-![Example creatures](examples/showcase.png)
+![Fourteen creatures made with the skill, each from the front, side and back](examples/showcase.png)
+
+[More examples](examples/more_examples.png). All were made with the cheapest image quality, about 2 to 5 cents per creature.
+
+## How it works
+
+![A grey guide, the drawn creature, and the finished game files](examples/how_it_works.png)
 
 ## You need
 - Claude Code (or another AI assistant that can read `SKILL.md` and run commands).
