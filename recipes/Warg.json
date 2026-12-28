@@ -1,0 +1,15 @@
+{
+ "name": "Warg",
+ "look": "a savage warg, a huge predatory hound with heavy shoulders and a long low head",
+ "ends": "a low sagging belly edge with two soft bumps",
+ "like": ["beast", "twotail", "serpent"],
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.24, 0.33, 0.4, 0.34], "path": [[0, 0, 0], [0.5, 0, 0], [1.0, 0, 0.1], [1.2, 0, 0.08]], "place": [-0.75, 0, 0.42], "paint": "plain dull charcoal grey"},
+  {"id": "head", "kit": "wedge_head", "size": 1.15, "attach": {"to": "body", "at": 1}, "sink": 0.12, "label": "long head with pale jaw and two short fangs", "paint": "charcoal grey, jaw pale bone"},
+  {"id": "ears", "kit": "ear", "size": 1.5, "attach": {"to": "head", "at": 0.2, "around": 40}, "mirror": true, "aim": [-0.3, 0.35, 1], "label": "pointed ears"},
+  {"id": "crest", "kit": "crest", "repeat": {"on": "body", "from": 0.95, "to": 0.35, "count": 5, "size": [0.9, 0.6]}, "label": "crest of large pointed tufts along the back", "paint": "black"},
+  {"id": "tail", "kit": "tail", "attach": {"to": "body", "at": 0}, "label": "thick tapering tail"},
+  {"id": "bumps", "kit": "belly_bumps", "attach": {"to": "body", "at": 0.85, "around": 150}},
+  {"id": "bumps2", "kit": "belly_bumps", "size": 0.9, "attach": {"to": "body", "at": 0.2, "around": 150}}
+ ]
+}

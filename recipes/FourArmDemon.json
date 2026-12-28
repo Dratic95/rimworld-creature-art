@@ -1,0 +1,14 @@
+{
+ "name": "FourArmDemon",
+ "camera": "upright",
+ "look": "a four-armed demon with a skull-like head",
+ "ends": "a rounded stump",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.25, 0.33, 0.42, 0.34], "length": 1.15, "aim": "up", "place": [0, 0, 0.25], "paint": "plain dull dark red"},
+  {"id": "head", "kit": "skull_head", "size": 1.15, "attach": {"to": "body", "at": 1}, "aim": "forward", "sink": -0.12, "label": "skull head with jutting toothed jaw", "paint": "pale bone"},
+  {"id": "horns", "kit": "bull_horn", "size": 1.0, "attach": {"to": "head", "at": 0.4, "around": 60}, "mirror": true, "aim": [0, 1, 0.5], "label": "long curved horns", "paint": "pale bone"},
+  {"id": "upper", "kit": "arm", "size": 1.15, "attach": {"to": "body", "at": 0.95, "around": 90}, "mirror": true, "aim": [0.1, 1, 0.1], "sink": 0.1, "label": "big upper arms with clawed fists"},
+  {"id": "lower", "kit": "arm", "size": 0.85, "attach": {"to": "body", "at": 0.5, "around": 85}, "mirror": true, "aim": [0.15, 1, -0.1], "sink": 0.1, "label": "smaller lower arms with clawed fists"},
+  {"id": "spikes", "kit": "spine", "size": 0.6, "repeat": {"on": "body", "around": 180, "from": 0.9, "to": 0.35, "count": 4}, "label": "row of short bone spikes down the back", "paint": "pale bone"}
+ ]
+}

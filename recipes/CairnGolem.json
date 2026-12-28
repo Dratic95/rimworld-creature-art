@@ -1,0 +1,16 @@
+{
+ "name": "CairnGolem",
+ "camera": "upright",
+ "mood": "sharp",
+ "look": "a cairn golem, a crooked pile of huge stones that came alive",
+ "ends": "a pile of stones",
+ "parts": [
+  {"id": "base", "shape": "block", "form": "rock", "dims": [1.15, 1.2, 0.6], "seed": 3, "place": [-0.55, 0, 0.25], "label": "pile of huge stones", "paint": "plain cool grey"},
+  {"id": "mid", "shape": "block", "form": "rock", "dims": [0.95, 1.0, 0.6], "seed": 5, "attach": {"to": "base", "at": 0.5, "around": 0}, "aim": "forward", "sink": 0.45, "one": true, "label": "pile of huge stones"},
+  {"id": "top", "shape": "block", "form": "rock", "dims": [0.6, 0.62, 0.5], "seed": 9, "attach": {"to": "mid", "at": 0.55, "around": 0, "shift": [-0.2, 0.14, 0.2]}, "aim": "forward", "one": true, "label": "crooked top stone with eyes"},
+  {"id": "eyes", "shape": "eye", "r": 0.05, "attach": {"to": "top", "at": 0.75, "around": 48}, "one": true},
+  {"id": "eyes2", "shape": "eye", "r": 0.05, "attach": {"to": "top", "at": 0.75, "around": -48}, "one": true},
+  {"id": "side", "shape": "block", "form": "rock", "dims": [0.5, 0.5, 0.5], "seed": 12, "attach": {"to": "mid", "at": 0.5, "around": 95}, "one": true, "sink": 0.12, "label": "one stone sticking out at the side"},
+  {"id": "shard", "kit": "crystal", "size": 0.8, "attach": {"to": "mid", "at": 0.25, "around": -50}, "one": true, "label": "one crystal in its shoulder", "paint": "flat blue grey"}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "ShardSwarm",
+ "camera": "mid",
+ "look": "a shard swarm, a cloud of loose floating stone splinters around one dark stone core with an eye",
+ "ends": "empty air",
+ "parts": [
+  {"id": "core", "shape": "block", "form": "rock", "dims": [0.8, 0.8, 0.8], "seed": 2, "place": [0.1, 0, 0.8], "label": "jagged dark meteor core with one eye", "paint": "dark slate"},
+  {"id": "eye", "shape": "eye", "r": 0.11, "attach": {"to": "core", "at": 0.97}},
+  {"id": "bits", "shape": "block", "form": "gem", "dims": [0.6, 0.22, 0.2], "aim": "any", "floating": true, "place": [0, 0, 0.8], "swarm": {"count": 13, "box": [1.7, 1.9, 1.9], "size": [0.6, 1.25], "seed": 4}, "label": "cloud of long sharp crystal splinters floating in the air", "paint": "plain grey violet"}
+ ]
+}

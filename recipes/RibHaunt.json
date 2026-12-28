@@ -1,0 +1,13 @@
+{
+ "name": "RibHaunt",
+ "camera": "mid",
+ "look": "a rib haunt, a floating spine with a hollow open rib cage and a bare skull",
+ "ends": "a bare tail bone hanging in the air",
+ "avoid": "flesh, robe",
+ "parts": [
+  {"id": "spine", "shape": "tube", "thick": [0.03, 0.08, 0.1, 0.09], "path": [[0, 0, 0], [0.12, 0, 0.45], [-0.02, 0, 0.95], [0.2, 0, 1.4]], "place": [-0.2, 0, 0.1], "aim": [1, 0, 0], "label": "bare curved spine", "paint": "pale grey bone"},
+  {"id": "ribs", "shape": "tube", "thick": [0.07, 0.06, 0.03], "path": [[0, 0, 0], [0.35, 0.1, 0], [0.5, 0.45, -0.05], [0.28, 0.72, -0.1]], "repeat": {"on": "spine", "count": 4, "from": 0.42, "to": 0.82, "around": 90, "size": [0.75, 1.1]}, "aim": "side", "roll": 180, "mirror": true, "label": "open hollow rib cage", "paint": "pale bone"},
+  {"id": "head", "kit": "skull_head", "size": 1.25, "attach": {"to": "spine", "at": 1}, "aim": [1, 0, -0.1], "sink": 0.02, "label": "large skull with jutting jaw"},
+  {"id": "horns", "kit": "horn", "size": 0.8, "attach": {"to": "head", "at": 0.3, "around": 45}, "mirror": true, "aim": [-0.8, 0.5, 0.6], "label": "two swept back horns"}
+ ]
+}

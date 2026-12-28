@@ -1,0 +1,15 @@
+{
+ "name": "VeilWidow",
+ "camera": "upright",
+ "look": "a veil widow, a tall bent figure hidden under one heavy draped cloth with a bone mask",
+ "ends": "the wide hem of its cloth",
+ "avoid": "hands",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.66, 0.46, 0.3, 0.24, 0.2], "cut": true, "path": [[0, 0, 0], [0.5, 0, 0.05], [1.0, 0, 0.02], [1.35, 0, -0.16], [1.5, 0, -0.42]], "aim": "up", "place": [-0.15, 0, 0.35], "label": "heavy draped cloth", "paint": "plain dark charcoal"},
+  {"id": "head", "kit": "mask_face", "size": 0.95, "attach": {"to": "body", "at": 1}, "aim": [1, 0, -0.35], "sink": 0.06, "label": "long bone mask", "paint": "pale bone"},
+  {"id": "c0", "shape": "block", "form": "spike", "dims": [0.75, 0.12, 0.12], "attach": {"to": "body", "at": 0.86, "around": 180}, "aim": [-0.45, 0, 1], "label": "fan of thin crown spikes", "paint": "dull gold"},
+  {"id": "c1", "shape": "block", "form": "spike", "dims": [0.68, 0.12, 0.12], "attach": {"to": "body", "at": 0.86, "around": 150}, "mirror": true, "aim": [-0.45, 0.35, 1], "label": "fan of thin crown spikes", "paint": "dull gold"},
+  {"id": "c2", "shape": "block", "form": "spike", "dims": [0.55, 0.12, 0.12], "attach": {"to": "body", "at": 0.86, "around": 120}, "mirror": true, "aim": [-0.45, 0.75, 1], "label": "fan of thin crown spikes", "paint": "dull gold"},
+  {"id": "hem", "kit": "skirt", "size": 1.0, "ring": {"on": "body", "at": 0.06, "count": 13}, "aim": [0, 0, -1], "sink": 0.16, "label": "torn hem in broad folds"}
+ ]
+}

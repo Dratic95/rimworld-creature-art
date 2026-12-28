@@ -1,0 +1,15 @@
+{
+ "name": "MossOgre",
+ "camera": "upright",
+ "mood": "soft",
+ "look": "a moss ogre, a hulking brute whose head sits low between huge shoulders",
+ "ends": "a broad pear-shaped belly",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.4, 0.55, 0.5, 0.36], "length": 1.0, "aim": "up", "place": [0, 0, 0.4], "paint": "plain dull moss green"},
+  {"id": "shoulders", "shape": "lump", "dims": [0.6, 0.62, 0.5], "attach": {"to": "body", "at": 0.85, "around": 90}, "mirror": true, "sink": 0.38, "aim": [-0.1, 1, 0.2], "label": "huge boulder-like shoulders"},
+  {"id": "head", "kit": "round_head", "attach": {"to": "body", "at": 0.95, "around": 0}, "aim": [1, 0, -0.15], "sink": 0.18, "label": "small troll head with a heavy brow and a jutting underbite"},
+  {"id": "tusks", "kit": "tusks", "size": 0.75, "attach": {"to": "head.snout", "at": 0.9}, "label": "two upward boar tusks", "paint": "bone"},
+  {"id": "arms", "kit": "arm", "size": 1.0, "attach": {"to": "shoulders", "at": 0.7, "around": 95}, "aim": [0.12, 1, -0.35], "label": "heavy gorilla arms with big clawed fists"},
+  {"id": "moss", "kit": "crest", "size": 0.9, "ring": {"on": "body", "at": 0.93, "count": 5, "from": 110, "to": 250}, "aim": [-0.5, 0, 0.8], "label": "shaggy mantle of hanging moss over the shoulders", "paint": "darker olive"}
+ ]
+}

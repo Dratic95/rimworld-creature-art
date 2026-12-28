@@ -1,0 +1,15 @@
+{
+ "name": "TriHydra",
+ "camera": "mid",
+ "look": "a tri-hydra, a fat sack body with three long necks and three heads",
+ "ends": "a round sagging belly",
+ "parts": [
+  {"id": "body", "shape": "lump", "dims": [1.15, 1.05, 0.85], "place": [-0.8, 0, 0.4], "label": "fat toad-like body with broad belly plates", "paint": "plain dull olive green"},
+  {"id": "n1", "shape": "tube", "thick": [0.2, 0.15, 0.13], "path": [[0, 0, 0], [0.4, 0, -0.1], [0.75, 0, 0.12]], "attach": {"to": "body", "at": 0.85, "around": 0}, "aim": [0.4, 0, 1], "join": "melt", "sink": 0.12},
+  {"id": "h1", "kit": "wedge_head", "size": 0.95, "attach": {"to": "n1", "at": 1}, "aim": [1, 0, -0.2], "sink": 0.08, "label": "three snake heads with heavy brows and closed jaws"},
+  {"id": "n2", "shape": "tube", "thick": [0.18, 0.14, 0.12], "path": [[0, 0, 0], [0.4, 0.12, 0.05], [0.62, 0.05, 0.18]], "attach": {"to": "body", "at": 0.8, "around": 65}, "aim": [0.7, 1, 0.5], "mirror": true, "join": "melt", "sink": 0.12},
+  {"id": "h2", "kit": "wedge_head", "size": 0.85, "attach": {"to": "n2", "at": 1}, "aim": [1, 0.25, -0.2], "sink": 0.08, "label": "three snake heads with heavy brows and closed jaws"},
+  {"id": "tail", "kit": "tail", "size": 0.9, "attach": {"to": "body", "at": 0}, "label": "short thick lizard tail"},
+  {"id": "sp", "kit": "spine", "size": 0.7, "repeat": {"on": "body", "count": 3, "from": 0.6, "to": 0.15}, "label": "row of short curved spines on the back", "paint": "dark green"}
+ ]
+}

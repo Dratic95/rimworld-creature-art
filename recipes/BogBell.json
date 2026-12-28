@@ -1,0 +1,17 @@
+{
+ "name": "BogBell",
+ "camera": "upright",
+ "mood": "soft",
+ "look": "a bog bell, a headless bell-shaped horror",
+ "ends": "a frilled skirt",
+ "avoid": "mouth, tentacles, cute",
+ "eyes": "dots",
+ "parts": [
+  {"id": "body", "shape": "lump", "dims": [1.15, 1.1, 1.1], "aim": "up", "place": [0, 0, 0.3], "label": "tall domed body", "paint": "plain dull grey-teal"},
+  {"id": "skirt", "kit": "skirt", "ring": {"on": "body", "at": 0.3, "count": 14}, "aim": [0, 0, -1], "sink": 0.1, "label": "frilled skirt of short lobes", "paint": "darker teal"},
+  {"id": "horn", "kit": "horn", "size": 1.2, "attach": {"to": "body", "at": 1}, "label": "crown of three sharp horns", "paint": "pale bone"},
+  {"id": "horns", "kit": "horn", "size": 1.0, "attach": {"to": "body", "at": 0.88, "around": 90}, "mirror": true, "aim": [0, 0.8, 1], "label": "crown of three sharp horns"},
+  {"id": "eye", "shape": "eye", "r": 0.04, "attach": {"to": "body", "at": 0.55, "around": 0}, "label": "row of three small eyes"},
+  {"id": "eyes", "shape": "eye", "r": 0.04, "attach": {"to": "body", "at": 0.53, "around": 28}, "mirror": true, "label": "row of three small eyes"}
+ ]
+}

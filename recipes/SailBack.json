@@ -1,0 +1,12 @@
+{
+ "name": "SailBack",
+ "look": "a sailback, a wide flat lizard-like crawler with a tall bony sail",
+ "ends": "a wide flat belly",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.2, 0.4, 0.42, 0.3], "path": [[0, 0, 0], [0.5, 0, 0.02], [1.0, 0, 0.02], [1.35, 0, 0]], "flat": 0.6, "place": [-0.8, 0, 0.28], "label": "wide flat body armoured in broad overlapping plates", "paint": "plain dull sand yellow"},
+  {"id": "head", "kit": "wedge_head", "size": 1.0, "attach": {"to": "body", "at": 1}, "sink": 0.12, "label": "broad crocodile head with a heavy brow ridge"},
+  {"id": "sail", "kit": "sail", "size": 1.45, "attach": {"to": "body", "at": 0.5, "around": 0}, "aim": "forward", "sink": -0.02, "label": "tall back sail of skin stretched between bony rays", "paint": "dull brick red"},
+  {"id": "tail", "kit": "club_tail", "size": 1.1, "attach": {"to": "body", "at": 0}, "label": "thick tail ending in an ankylosaur club"},
+  {"id": "fins", "kit": "spine", "size": 0.8, "repeat": {"on": "body", "count": 4, "from": 0.8, "to": 0.3, "around": 80}, "aim": [-0.6, 1, 0.1], "mirror": true, "label": "armoured side edge with a row of flat pointed plates"}
+ ]
+}

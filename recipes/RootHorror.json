@@ -1,0 +1,14 @@
+{
+ "name": "RootHorror",
+ "camera": "upright",
+ "look": "a root horror, a dead tree stump that walks on nothing but a tangle of roots",
+ "ends": "a tangle of thick roots",
+ "avoid": "bark lines, leaves",
+ "parts": [
+  {"id": "trunk", "shape": "tube", "thick": [0.5, 0.34, 0.36, 0.3], "cut": true, "length": 1.15, "aim": "up", "place": [0, 0, 0.3], "label": "thick stump body", "paint": "plain dull grey brown"},
+  {"id": "roots", "kit": "tentacle", "size": 1.05, "ring": {"on": "trunk", "at": 0.1, "count": 7}, "aim": "out", "raise": -25, "label": "tangle of thick roots around the bottom"},
+  {"id": "branch", "kit": "antler", "size": 1.35, "attach": {"to": "trunk", "at": 0.93, "around": 90}, "aim": [-0.1, 0.75, 1], "mirror": true, "label": "two bare branches like antlers"},
+  {"id": "hollow", "shape": "lump", "dims": [0.34, 0.3, 0.42], "attach": {"to": "trunk", "at": 0.55, "around": 0}, "carve": true, "aim": "back", "sink": 0.17},
+  {"id": "eyes", "shape": "eye", "r": 0.05, "attach": {"to": "trunk", "at": 0.82, "around": 35}, "mirror": true, "label": "two eyes above a hollow mouth"}
+ ]
+}

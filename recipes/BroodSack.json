@@ -1,0 +1,13 @@
+{
+ "name": "BroodSack",
+ "look": "a brood sack, a tiny head dragging a gigantic swollen egg sack",
+ "ends": "a swollen sack on the ground",
+ "mood": "soft",
+ "parts": [
+  {"id": "sack", "shape": "lump", "dims": [1.45, 1.25, 1.15], "place": [-1.1, 0, 0.5], "label": "gigantic swollen termite queen abdomen in overlapping bands", "paint": "plain dull flesh pink"},
+  {"id": "neck", "shape": "tube", "thick": [0.26, 0.2, 0.16], "path": [[0, 0, 0], [0.3, 0, -0.02], [0.5, 0, 0.05]], "attach": {"to": "sack", "at": 0.97, "around": 180}, "aim": [1, 0, -0.1], "sink": 0.15, "label": "thin armoured wasp waist", "paint": "dark brown"},
+  {"id": "head", "kit": "bug_head", "size": 0.95, "attach": {"to": "neck", "at": 1}, "sink": 0.06, "label": "tiny ant head with four eyes", "paint": "dark brown"},
+  {"id": "jaws", "kit": "hook_jaws", "size": 0.8, "attach": {"to": "head", "at": 1}, "label": "small toothed ant jaws"},
+  {"id": "eggs", "shape": "lump", "dims": [0.34, 0.34, 0.3], "repeat": {"on": "sack", "count": 4, "from": 0.72, "to": 0.2, "size": [0.7, 1.1]}, "aim": "along", "sink": 0.13, "label": "row of bulging pale egg blisters along the top", "paint": "pale yellowish"}
+ ]
+}

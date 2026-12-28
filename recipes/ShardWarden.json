@@ -1,0 +1,14 @@
+{
+ "name": "ShardWarden",
+ "camera": "upright",
+ "look": "a shard warden, a hovering war machine: one long upright spindle inside a ring of blades",
+ "ends": "a sharp point hanging in the air",
+ "eyes": "slits",
+ "parts": [
+  {"id": "body", "shape": "block", "corners": [[0, 0.0, 0], [0.75, 0.34, 0], [0.75, -0.34, 0], [0.75, 0.17, 0.3], [0.75, -0.17, 0.3], [0.75, 0.17, -0.3], [0.75, -0.17, -0.3], [1.35, 0.2, 0], [1.35, -0.2, 0], [1.35, 0.1, 0.18], [1.35, -0.1, 0.18], [1.35, 0.1, -0.18], [1.35, -0.1, -0.18]], "aim": "up", "place": [0, 0, 0.2], "label": "long upright spindle", "paint": "plain pale grey metal"},
+  {"id": "blades", "shape": "block", "form": "plate", "dims": [0.8, 0.3, 0.08], "ring": {"on": "body", "at": 0.55, "count": 7, "from": 26, "to": 386}, "sink": -0.12, "floating": true, "aim": "out", "raise": 25, "label": "ring of flat blades around the middle", "paint": "dark steel grey"},
+  {"id": "crown", "kit": "straight_blade", "size": 0.6, "attach": {"to": "body", "at": 1}, "aim": [-0.3, 0, 1], "label": "one tall fin on top"},
+  {"id": "orb", "shape": "lump", "dims": [0.24, 0.26, 0.26], "attach": {"to": "body", "at": 0.86, "around": 0}, "aim": "forward", "sink": 0.08, "face": true, "label": "one round eye socket"},
+  {"id": "eye", "shape": "eye", "r": 0.07, "attach": {"to": "orb", "at": 1}}
+ ]
+}

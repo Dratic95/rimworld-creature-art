@@ -1,0 +1,12 @@
+{
+ "name": "WheelWorm",
+ "camera": "mid",
+ "look": "a wheel worm: its whole thick segmented body is curled upright into one big open ring",
+ "ends": "a ring",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.24, 0.24, 0.2, 0.07], "path": "ring", "length": 3.6, "turn": 292, "place": [-0.05, 0, 0.2], "aim": "back", "label": "open ring body", "paint": "plain dull brick red"},
+  {"id": "plates", "kit": "spine", "size": 1.1, "repeat": {"on": "body", "around": "outer", "from": 0.12, "to": 0.9, "count": 8, "size": [1.2, 0.7]}, "label": "pointed plates along the outer edge", "paint": "dark grey"},
+  {"id": "head", "kit": "shield_head", "size": 1.0, "attach": {"to": "body", "at": 0}, "sink": 0.08, "label": "angular rhinoceros-beetle head shield", "paint": "dark grey"},
+  {"id": "jaws", "kit": "hook_jaws", "attach": {"to": "head", "at": 1}, "label": "hooked jaws", "paint": "pale bone"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "CrystalSlug",
+ "look": "a crystal slug, a long low heavy slug with hard-edged crystals growing out of its back",
+ "ends": "a flat belly edge",
+ "mood": "soft",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.05, 0.26, 0.36, 0.3, 0.26], "path": [[0, 0, 0], [0.5, 0, 0.15], [1.0, 0, 0.2], [1.35, 0, 0.2], [1.6, 0, 0.18]], "flat": 0.9, "place": [-1, 0, 0.1], "paint": "plain dull ochre brown"},
+  {"id": "head", "kit": "blunt_head", "attach": {"to": "body", "at": 1}, "sink": 0.25, "label": "blunt slug head with a wide mouth"},
+  {"id": "feelers", "kit": "horn", "size": 0.55, "attach": {"to": "head", "at": 0.6, "around": 30}, "mirror": true, "aim": [0.5, 0.4, 1], "label": "two short feelers"},
+  {"id": "big", "kit": "crystal", "size": 1.3, "attach": {"to": "body", "at": 0.55, "around": 20}, "one": true, "label": "huge lopsided crystals", "paint": "flat grey blue"},
+  {"id": "mid", "kit": "crystal", "size": 0.9, "attach": {"to": "body", "at": 0.72, "around": -20}, "one": true, "aim": [0.1, -0.4, 1], "label": "huge lopsided crystals"},
+  {"id": "low", "kit": "crystal", "size": 0.95, "attach": {"to": "body", "at": 0.35, "around": 45}, "one": true, "label": "huge lopsided crystals"},
+  {"id": "rear", "kit": "crystal", "size": 0.7, "attach": {"to": "body", "at": 0.3, "around": -15}, "one": true, "aim": [-0.6, -0.2, 1], "label": "huge lopsided crystals"}
+ ]
+}

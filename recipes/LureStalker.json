@@ -1,0 +1,13 @@
+{
+ "name": "LureStalker",
+ "camera": "mid",
+ "look": "a lure stalker, a hunched thing whose long neck arches forward and hangs down to a heavy bulb head",
+ "ends": "a flat trailing tail",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.03, 0.2, 0.3, 0.24, 0.15, 0.13], "path": [[0, 0, 0], [0.5, 0, 0.05], [0.95, 0, 0.35], [1.15, 0, 0.85], [1.45, 0, 1.1], [1.75, 0, 0.92]], "place": [-1.1, 0, 0.15], "paint": "plain dull purple grey", "label": "eel-like body arching up and over in a hook with broad belly plates"},
+  {"id": "bulb", "shape": "lump", "dims": [0.62, 0.6, 0.7], "attach": {"to": "body", "at": 1}, "aim": [0.35, 0, -1], "sink": 0.08, "face": true, "label": "heavy anglerfish skull hanging down", "paint": "pale sickly yellow"},
+  {"id": "eye", "shape": "eye", "r": 0.05, "attach": {"to": "bulb", "at": 0.55, "around": 45}, "mirror": true},
+  {"id": "teeth", "kit": "tooth", "size": 1.1, "ring": {"on": "bulb", "at": 0.93, "count": 6}, "aim": "down", "label": "ring of long needle teeth under the skull", "paint": "bone"},
+  {"id": "fins", "kit": "back_plate", "size": 0.9, "repeat": {"on": "body", "count": 5, "from": 0.22, "to": 0.5, "size": [0.6, 1]}, "label": "row of jagged bony dorsal plates along the back"}
+ ]
+}

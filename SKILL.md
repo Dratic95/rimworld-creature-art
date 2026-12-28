@@ -5,7 +5,7 @@ description: Draw monster, animal and creature textures in the real RimWorld art
 
 # RimWorld creature art
 
-One picture gives all three views. A grey mannequin guide fixes the camera, a fixed prompt fixes the style, and a script fixes what image models get wrong. Do not skip any of the three.
+One picture gives all three views. A grey base fixes the camera and the body, a fixed prompt fixes the style, and a script fixes what image models get wrong. Do not skip any of the three.
 
 `SKILL` below means this skill's folder. See `examples/showcase.png` for the target look.
 
@@ -19,7 +19,13 @@ Measured on 367 real creatures (vanilla, DLCs, Poupun, Dark Ages, Kenshi, Vanill
 
 ## Workflow
 
-### 1. Pick the guide
+### 1. Get a base
+**Monsters, bosses, made-up creatures, anything unusual: build your own base.** Read `SKILL/BUILDER.md`: you put a body together from shapes and ready-made parts, and the tool draws the base and writes the painting prompt. This is the normal way; the guides below give every creature the same few bodies. After building, go on with step 4.
+
+**Ordinary animals: pick a guide.** Then follow steps 2 and 3.
+
+**No arms, legs or feet by default** in either way. Give a creature limbs only when they matter to what it is.
+
 | Guide (`SKILL/guides/`) | For |
 |---|---|
 | `guide_beast` | wolves, cats, bears, boars: four legs, low head |
@@ -45,7 +51,7 @@ Use the `_green` file, and green in the prompt, when the creature is pink, purpl
 
 **Held weapon:** add a line `THE FRONT VIEW MUST CLEARLY SHOW: the [weapon] held upright in the fist on the left side of the picture.`, say "short" and "close to the body" so it stays inside the picture, name it in the side and back lines too, end the STYLE part with "left-right symmetrical except for the weapon" and finish with `--mirror off` (the symmetry FAIL is then expected). Weapons and horns are what the model forgets most.
 
-The model copies the guide's shapes. If no guide fits (tentacles, eight arms), add a body plan to `scripts/make_guides.py` and run `uv run SKILL/scripts/make_guides.py OUTDIR` (add `green` for the green set). Changing the guide works; arguing with it in the prompt does not.
+The model copies the guide's shapes. If no guide fits, use the builder; arguing with a guide in the prompt does not work.
 
 ### 2. Describe the creature
 - Open with what it is, then 4 to 6 big features. At least two must change the outline: horns, mane, spines, tusks, ears, plates.
@@ -53,7 +59,8 @@ The model copies the guide's shapes. If no guide fits (tentacles, eight arms), a
 - Avoid dirt words (rust, even as a colour: say "brick red"; cave, weathered, tattered, rotten): they bring grain and grime. Avoid "lean", "wolf-like", "muscular": they bring long legs and muscles.
 - Fur, feathers, moss: "a few large pointed tufts".
 - Texture words bring texture: say "smooth plain hide", never "scales" or "bark" (add `scale pattern` or `bark lines` to `avoid`). But do not make everything "smooth" and "rounded": that turns monsters into toys. Give bosses and scary ones "sharp", "angular", "hard-edged", "long and powerful, not fat", "terrifying", and put `fat, chubby, cute, round eyes` in `avoid`. This turned a toad-like dragon into a dragon king in one try.
-- Exact counts ("two tails", "three heads") only work with a guide that has them.
+- **Name real things.** "Ram horns curled round the cheeks", "crocodile head with a heavy brow ridge", "shaggy mantle of hanging moss" get designed; "big horns", "wedge head", "tufts" get traced from the grey base and look like a toy.
+- Exact counts ("two tails", "three heads") only work when the base has them.
 
 ### 3. Generate
 Use any image generator that accepts a reference picture. Give it the one guide file as reference, a wide `21:9` picture (or the widest it has), and the cheapest quality first. It was tested with Arcane Studio (`generate`, `tier` = `draft`); other generators may need small prompt changes. No image tool connected? Give the user the filled-in prompt and the guide file to use in their own generator, and ask for the result back. Use only the guide as reference: a finished creature added as a "style anchor" leaks its spots and grime. **Never send game or mod textures as references**; they are other people's art.

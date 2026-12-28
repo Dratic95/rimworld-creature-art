@@ -1,0 +1,13 @@
+{
+ "name": "Reaper",
+ "camera": "upright",
+ "look": "a reaper, an insect-like killer with a head like an axe blade",
+ "ends": "one big round abdomen",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.08, 0.34, 0.36, 0.2], "path": [[0, 0, 0], [0.3, 0, 0.1], [0.55, 0, 0.3], [0.72, 0, 0.55]], "place": [-0.6, 0, 0.15], "label": "round banded abdomen", "paint": "dark brown"},
+  {"id": "trunk", "shape": "tube", "thick": [0.18, 0.24, 0.2], "length": 0.5, "attach": {"to": "body", "at": 1}, "aim": "up", "sink": 0.12, "label": "narrow armoured trunk", "paint": "plain dull olive green"},
+  {"id": "head", "kit": "axe_head", "attach": {"to": "trunk", "at": 1}, "sink": 0.05, "label": "long wedge head", "paint": "olive green"},
+  {"id": "front", "kit": "scythe", "attach": {"to": "trunk", "at": 0.6, "around": 90}, "aim": [0.8, 0.75, -0.5], "mirror": true, "roll": 90, "label": "front scythe blades", "paint": "pale bone"},
+  {"id": "rear", "kit": "scythe", "attach": {"to": "trunk", "at": 0.55, "around": 100}, "aim": [-0.8, 0.6, -0.5], "mirror": true, "roll": -90, "label": "rear scythe blades", "paint": "pale bone"}
+ ]
+}

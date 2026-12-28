@@ -1,0 +1,15 @@
+{
+ "name": "TowerSnail",
+ "look": "a tower snail, a small slug carrying a tall leaning spire of a shell",
+ "ends": "a flat slug sole",
+ "mood": "soft",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.06, 0.24, 0.27, 0.22], "path": [[0, 0, 0], [0.5, 0, 0.1], [1.0, 0, 0.1], [1.35, 0, 0.14]], "flat": 0.85, "place": [-0.75, 0, 0.15], "paint": "plain dull tan", "label": "small slug body with a frilled sole"},
+  {"id": "head", "kit": "blunt_head", "attach": {"to": "body", "at": 1}, "sink": 0.2, "label": "blunt slug head with a wide mouth"},
+  {"id": "feelers", "kit": "feeler", "size": 0.75, "attach": {"to": "head", "at": 0.6, "around": 30}, "mirror": true, "aim": [0.4, 0.3, 1], "label": "two snail feelers with knobs"},
+  {"id": "w1", "shape": "lump", "dims": [0.62, 0.95, 0.95], "attach": {"to": "body", "at": 0.42, "around": 0}, "aim": [-0.25, 0, 1], "sink": 0.16, "label": "tall leaning spiral whelk shell in four ridged turns", "paint": "plain dull blue grey"},
+  {"id": "w2", "shape": "lump", "dims": [0.55, 0.72, 0.72], "attach": {"to": "w1", "at": 1}, "aim": "along", "sink": 0.24, "label": "tall leaning spiral whelk shell in four ridged turns"},
+  {"id": "w3", "shape": "lump", "dims": [0.48, 0.5, 0.5], "attach": {"to": "w2", "at": 1}, "aim": "along", "sink": 0.22, "label": "tall leaning spiral whelk shell in four ridged turns"},
+  {"id": "tip", "shape": "block", "form": "spike", "dims": [0.5, 0.32, 0.32], "attach": {"to": "w3", "at": 1}, "aim": "along", "sink": 0.16}
+ ]
+}

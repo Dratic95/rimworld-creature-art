@@ -2,15 +2,24 @@
 
 A skill that teaches Claude to draw creatures in RimWorld's style: front, side and back view, ready for a mod.
 
-![Twenty-one creatures made with the skill, each from the front, side and back](examples/showcase.png)
+![Twenty-one creatures built from scratch, each from the front, side and back](examples/builder_showcase.png)
 
-These were made with the cheapest image quality, one to three pictures each (about 2 to 7 cents per creature). [More examples](examples/more_examples.png) from while the skill was being built.
+Every body above was put together by the AI itself. They were painted with the cheapest image quality, one to three pictures each (about 2 to 7 cents per creature).
 
-## How it works
+## The creature builder
+
+![Grey bases built from shapes and parts, and the finished creatures](examples/builder_how.png)
+
+The AI writes a small recipe: which shapes and ready-made parts, where they sit, how big they are. `scripts/creature_builder.py` turns it into a grey base that matches from all three sides, checks it, refuses bodies that look too much like an earlier one, and writes the painting prompt. There are 50 ready-made parts and 25 example recipes, and it can also shape its own parts. Arms and legs are off unless the creature needs them, like in the game. How to write a recipe: [BUILDER.md](BUILDER.md).
+
+## Ordinary animals: ready-made guides
+
+![Twenty-one creatures made with the pose guides](examples/showcase.png)
+
 
 ![A grey guide, the drawn creature, and the finished game files](examples/how_it_works.png)
 
-There are 18 guides: beast, tall grazer, winged, bird, long-necked bird, lizard, coiled snake, insect, scorpion, segmented crawler, shell, six legs, two tails, three heads, brute, blob, floater, and a legless colonist-style pawn.
+[More examples](examples/more_examples.png). There are 18 guides: beast, tall grazer, winged, bird, long-necked bird, lizard, coiled snake, insect, scorpion, segmented crawler, shell, six legs, two tails, three heads, brute, blob, floater, and a legless colonist-style pawn.
 
 ## You need
 - Claude Code (or another AI assistant that can read `SKILL.md` and run commands).
@@ -26,7 +35,7 @@ The skills folder is:
 - Windows: `C:\Users\YOU\.claude\skills\`
 - Mac and Linux: `~/.claude/skills/`
 
-Start a new chat and ask: "Draw a horned swamp wolf for my RimWorld mod."
+Start a new chat and ask: "Build a monster nobody has seen before for my RimWorld mod."
 
 ## Without Claude
 Open `SKILL.md`, copy the prompt, fill in the parts in [brackets], and give it to your image generator together with a picture from `guides/`. Then run:

@@ -1,0 +1,12 @@
+{
+ "name": "GloomRay",
+ "look": "a gloom ray, a flat gliding thing shaped like a wide arrowhead",
+ "ends": "a thin whip tail",
+ "parts": [
+  {"id": "body", "shape": "sheet", "outline": [[0.75, 0], [0.55, 0.22], [0.2, 0.62], [-0.05, 1.05], [-0.3, 0.95], [-0.35, 0.45], [-0.6, 0.18], [-0.6, -0.18], [-0.35, -0.45], [-0.3, -0.95], [-0.05, -1.05], [0.2, -0.62], [0.55, -0.22]], "thick": 0.22, "puff": true, "aim": "forward", "place": [0, 0, 0.5], "label": "wide manta ray body with scalloped wing edges", "paint": "plain dark blue grey"},
+  {"id": "hump", "shape": "lump", "dims": [1.0, 0.42, 0.42], "place": [-0.45, 0, 0.55], "label": "raised armoured spine ridge down the middle"},
+  {"id": "tail", "shape": "tube", "thick": [0.1, 0.06, 0.02], "path": [[0, 0, 0], [0.5, 0, 0.05], [1.0, 0, 0.3]], "attach": {"to": "hump", "at": 0}, "aim": "back", "sink": 0.08, "label": "long stingray whip tail with a barb"},
+  {"id": "horns", "kit": "horn", "size": 0.7, "attach": {"to": "hump", "at": 0.92, "around": 60}, "aim": [1, 0.35, 0.1], "mirror": true, "label": "two forward curved manta horns", "paint": "bone"},
+  {"id": "eye", "shape": "eye", "r": 0.04, "attach": {"to": "hump", "at": 0.86, "around": 40}, "mirror": true}
+ ]
+}

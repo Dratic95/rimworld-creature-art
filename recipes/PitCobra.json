@@ -1,0 +1,13 @@
+{
+ "name": "PitCobra",
+ "camera": "mid",
+ "look": "a pit cobra, a giant snake on stacked coils with a spread hood",
+ "ends": "stacked coils",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.05, 0.17, 0.2, 0.19], "path": "coil", "turns": 2.4, "radius": 0.55, "height": 0.55, "place": [0, 0, 0.2], "label": "stacked coils", "paint": "plain dull teal"},
+  {"id": "neck", "shape": "tube", "thick": [0.2, 0.17, 0.13], "path": [[0, 0, 0], [0.35, 0, -0.15], [0.75, 0, 0.05], [0.95, 0, 0.2]], "place": [-0.05, 0, 0.55], "aim": [0.15, 0, 1]},
+  {"id": "hood", "kit": "hood", "size": 1.05, "attach": {"to": "neck", "at": 0.35, "around": 0}, "aim": [0.05, 0, 1], "sink": 0.02, "label": "wide neck hood"},
+  {"id": "head", "kit": "snake_head", "size": 1.0, "attach": {"to": "neck", "at": 1}, "aim": [1, 0, -0.15], "sink": 0.05, "label": "flat arrow head"},
+  {"id": "fangs", "kit": "fangs", "size": 0.8, "attach": {"to": "head", "at": 0.85, "around": 180}, "label": "two fangs", "paint": "bone"}
+ ]
+}

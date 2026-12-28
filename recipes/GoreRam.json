@@ -1,0 +1,11 @@
+{
+ "name": "GoreRam",
+ "look": "a gore ram, a wall of muscle: enormous front, tiny rear, huge curled horns",
+ "ends": "a low heavy chest edge",
+ "parts": [
+  {"id": "body", "shape": "tube", "thick": [0.16, 0.26, 0.5, 0.52], "path": [[0, 0, 0], [0.4, 0, 0.05], [0.9, 0, 0.28], [1.2, 0, 0.25]], "place": [-0.95, 0, 0.3], "paint": "plain dull red brown", "label": "huge front sloping to a tiny rear"},
+  {"id": "head", "kit": "round_head", "size": 1.05, "attach": {"to": "body", "at": 1}, "aim": [1, 0, -0.35], "sink": 0.2, "label": "low heavy head"},
+  {"id": "horns", "kit": "ram_horn", "size": 1.25, "attach": {"to": "head", "at": 0.35, "around": 70}, "mirror": true, "label": "huge curled ram horns", "paint": "pale bone"},
+  {"id": "mane", "kit": "crest", "size": 1.2, "repeat": {"on": "body", "count": 4, "from": 0.92, "to": 0.45, "size": [1, 0.6]}, "label": "mane of thick tufts", "paint": "black"}
+ ]
+}
