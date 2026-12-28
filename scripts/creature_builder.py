@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def find(name):
     for d in (HERE, os.path.join(HERE, '..'), os.path.join(HERE, '..', 'builder')):
         if os.path.exists(os.path.join(d, name)): return os.path.join(d, name)
-LIB = os.environ.get('CREATURE_LIBRARY') or os.path.join(os.path.expanduser('~'), '.rimworld-creature-builder', 'library.jsonl')
+LIB = os.path.abspath(os.environ.get('CREATURE_LIBRARY') or os.path.join(os.path.expanduser('~'), '.rimworld-creature-builder', 'library.jsonl'))
 VIEWS = ('south', 'east', 'north'); SAY = {'south': 'front', 'east': 'side', 'north': 'back'}
 CAM = {'high': 55, 'mid': 30, 'upright': 12}
 LIMIT = 0.58          # alike() above this = too similar. In the real game: cougar/tiger 0.70, labrador/wolf 0.60, unrelated creatures under 0.5
